@@ -98,3 +98,5 @@ Review the file list carefully. Confirm that `.venv`, PDFs, local databases, and
 </box>
 
 **Send me the output of `git status`.** Then I'll give you the complete professional `README.md` for PharmaGPT, including architecture, technology stack, features, installation, and project workflow.
+
+.streamlit/secrets.toml
