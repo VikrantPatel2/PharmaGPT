@@ -1,0 +1,100 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local vector database
+chroma/
+chroma_db/
+vector_db/
+C:/PharmaGPT_VectorDB/
+
+# Reports and generated data
+reports/*.csv
+reports/*.pdf
+
+# Uploaded documents
+uploads/
+data/raw/
+*.pdf
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+```
+ 
+**Important:** If you have a PDF that you want to publish as a sample, keep it in a separate public sample folder and review its licensing before uploading. This ignore rule excludes all PDFs by default.
+
+### 2.2 Create `requirements.txt`
+
+Run:
+
+```powershell
+python -m pip freeze > requirements.txt
+```
+
+This records the packages installed in your active virtual environment.
+
+### 2.3 Check Git availability
+
+Run:
+
+```powershell
+git --version
+```
+
+If Git is installed, initialize your repository:
+
+```powershell
+git init
+git add .
+git status
+```
+
+Review the file list carefully. Confirm that `.venv`, PDFs, local databases, and secrets are not staged.
+
+### 2.4 What your final GitHub project should contain
+
+- `app.py`
+- `src/`
+- `requirements.txt`
+- `.gitignore`
+- `README.md`
+- Test scripts
+- A few application screenshots
+
+<box border radius="lg" padding={3} gap={2}>
+  **Step 2 completion checklist**
+  - [ ] `.gitignore` created
+  - [ ] `requirements.txt` generated
+  - [ ] Git installed
+  - [ ] Files staged and reviewed
+</box>
+
+**Send me the output of `git status`.** Then I'll give you the complete professional `README.md` for PharmaGPT, including architecture, technology stack, features, installation, and project workflow.
